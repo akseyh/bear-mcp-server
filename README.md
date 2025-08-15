@@ -1,5 +1,6 @@
 # Bear MCP Server
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/akseyh/bear-mcp-server)](https://archestra.ai/mcp-catalog/akseyh__bear-mcp-server)
 [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/akseyh-bear-mcp-server-badge.png)](https://mseep.ai/app/akseyh-bear-mcp-server)
 
 [![Verified on MseeP](https://mseep.ai/badge.svg)](https://mseep.ai/app/4ba4aa63-76ae-41d7-9d41-851d9acf7013)
