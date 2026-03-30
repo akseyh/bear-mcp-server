@@ -17,6 +17,10 @@ https://bear.app/faq/where-are-bears-notes-located
 - Search notes by text
 - List all tags
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/akseyh-bear-mcp-server).
+
 ## Installation
 
 ```bash
